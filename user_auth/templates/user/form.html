@@ -1,0 +1,28 @@
+
+{% extends '../master.html'%}
+
+
+{% block title%}Login{% endblock %}
+{% block content %}
+
+
+
+<div id="container">
+    <div id="form-login">
+    <h1> Login </h1>
+    <form action="{% url 'sign_in' %}" method="post">
+        {% csrf_token %}
+        
+        <input type="text" name="userId" required placeholder="Login Id">
+        <input type="password" name="password" required placeholder="Password">
+        <button type="submit">Sign In</button>
+    </form>
+</div>
+
+<div><a href="">Forget Password?</a></div>
+
+<div><a href="{% url 'sign_up'%}">Sign Up</a></div>
+
+</div>
+
+{% endblock %}

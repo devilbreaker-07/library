@@ -1,0 +1,25 @@
+ <header id="navigation">
+        <div id="nav-heading">
+            <a href="{% url 'home' %}"><h3>Open Library </h3></a>
+        </div>
+
+            <div>
+                <p>{{name}}</p>
+            </div>
+
+
+        <div id="nav-menulist">
+           
+            <ul id="nav-ul">
+                <li><a href="{% url 'home' %}">HOME</a></li>
+                <li><a href="{% url 'books_media' %}">BOOKS & MEDIA</a></li>
+                <li><a href="{% url 'services' %}">SERVICE</a></li>
+                <li><a href="{% url 'news-events' %}">NEWS</a></li>
+                <li><a href="{% url 'contact' %}">CONTACT</a></li>
+            </ul>
+            <a href="{% url 'logout_url'%}">Logout</a>
+        </div>
+    </header>
+
+
+

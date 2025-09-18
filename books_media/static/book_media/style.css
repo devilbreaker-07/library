@@ -1,0 +1,57 @@
+#book-search{
+    width: 100%;
+    height: 50px;
+    background-color: tomato;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    
+}
+
+#book-search>input{
+    width: 30%;
+    height: 30px;
+    font-size: 1.2rem;
+    border-radius: 6px;
+    outline: none;
+    border: none;
+}
+#book-search>input::placeholder{
+    color: rgba(0, 0, 255, 0.6);
+    font-size:.9rem;
+   
+}
+
+#book-content{
+    width: 100%;
+    height:fit-content;
+    background-color:aliceblue ;
+}
+
+#container{
+    display: grid;
+    gap: 20px;
+    grid-template-columns:auto auto auto;
+}
+.cards{
+     width: 400px;
+     height: 400px;
+
+      
+}
+
+
+.cards>img{
+    width: 250px;
+    height: 200px;
+    border: solid black;
+   transform: translate(30%);
+
+}
+
+aside{
+    position: relative;
+    top:20px;
+    left:20px;
+}
